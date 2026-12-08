@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FX BOOKVAULT: Forex Trading for Beginners — The Complete Foundation Guide</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#040b1a',
+              900: '#061026',
+              800: '#0c1d42',
+              700: '#132a5c',
+              600: '#1c3b7d'
+            },
+            gold: {
+              300: '#fae38c',
+              400: '#f3d266',
+              500: '#d4af37',
+              600: '#b38e22',
+              700: '#8a6b13'
+            }
+          },
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      background-color: #061026;
+      color: #f1f5f9;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #0e2452 0%, #061026 45%, #040b1a 100%);
+      min-height: 100vh;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fae38c 0%, #d4af37 45%, #f3d266 75%, #b38e22 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-border-glow {
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 10px 35px -10px rgba(0, 0, 0, 0.7), 0 0 22px rgba(212, 175, 55, 0.08);
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #f3d266 0%, #d4af37 50%, #b38e22 100%);
+      color: #061026;
+      font-weight: 700;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.35);
+    }
+    .world-dot-grid {
+      background-image: radial-gradient(rgba(212, 175, 55, 0.16) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #040b1a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1c3b7d;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #d4af37;
+    }
+  </style>
+</head>
+<body class="text-slate-100 antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-navy-950/90 backdrop-blur-md border-b border-gold-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <button id="mobileMenuBtn" aria-label="Open Table of Contents" class="lg:hidden p-2.5 rounded-xl bg-navy-800 border border-gold-500/30 text-gold-400 hover:bg-navy-700">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <button onclick="navigateTo('cover')" class="flex items-center gap-2.5 text-left group">
+          <!-- FX BookVault Crest SVG -->
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 p-1.5 flex items-center justify-center shadow-md">
+            <svg viewBox="0 0 36 28" class="w-full h-full fill-navy-950">
+              <rect x="13" y="4" width="2.5" height="9" rx="0.5"></rect>
+              <rect x="16.8" y="1" width="2.5" height="12" rx="0.5"></rect>
+              <rect x="20.6" y="6" width="2.5" height="7" rx="0.5"></rect>
+              <path d="M18 16 C12 12, 4 12, 1 15 L1 24 C5 21, 12 21, 18 25 C24 21, 31 21, 35 24 L35 15 C32 12, 24 12, 18 16 Z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm sm:text-base tracking-wider gold-gradient-text leading-tight">FX BOOKVAULT</div>
+            <div class="text-[11px] text-slate-400 hidden sm:block">Forex Trading for Beginners</div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Quick Search Bar -->
+      <div class="relative flex-1 max-w-md">
+        <div class="relative">
+          <svg class="w-4 h-4 text-gold-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input
+            id="globalSearchInput"
+            type="text"
+            placeholder="Search symbols (EUR/USD, ₵, XAU), candles, chapters..."
+            class="w-full bg-navy-800/90 border border-gold-500/30 focus:border-gold-400 rounded-xl pl-10 pr-4 py-2 text-xs sm:text-sm text-slate-100 placeholder-slate-400 focus:outline-none"
+          />
+        </div>
+        <!-- Search Results Dropdown -->
+        <div id="searchResultsBox" class="hidden absolute left-0 right-0 mt-2 bg-navy-900 border border-gold-500/40 rounded-2xl shadow-2xl max-h-80 overflow-y-auto z-50 p-2"></div>
+      </div>
+
+      <!-- Progress Pill -->
+      <div class="flex items-center gap-3">
+        <div class="hidden md:flex flex-col items-end">
+          <div class="text-[11px] font-medium text-slate-300">
+            Progress: <span id="progressCountText" class="text-gold-400 font-bold">0/12</span> Chapters
+          </div>
+          <div class="w-28 h-1.5 bg-navy-800 rounded-full overflow-hidden mt-1 border border-gold-500/20">
+            <div id="progressBarFill" class="h-full bg-gradient-to-r from-gold-500 to-gold-300 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+        <button onclick="navigateTo('cover')" class="px-3 py-2 rounded-xl text-xs font-semibold bg-navy-800 hover:bg-navy-700 border border-gold-500/30 text-gold-300">
+          Cover
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER BACKDROP -->
+  <div id="drawerBackdrop" class="fixed inset-0 bg-black/70 backdrop-blur-xs z-40 hidden lg:hidden"></div>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex gap-6">
+
+    <!-- SIDEBAR TABLE OF CONTENTS -->
+    <aside id="tocSidebar" class="fixed lg:sticky top-0 lg:top-20 left-0 z-50 lg:z-30 h-full lg:h-[calc(100vh-6rem)] w-80 lg:w-72 xl:w-80 shrink-0 bg-navy-900/95 lg:bg-navy-900/80 backdrop-blur-xl border-r lg:border border-gold-500/25 lg:rounded-2xl flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200">
+      <div class="p-4 border-b border-gold-500/20 flex items-center justify-between">
+        <div>
+          <div class="text-[11px] uppercase tracking-widest text-gold-400 font-bold">Table of Contents</div>
+          <div class="text-xs text-slate-400 mt-0.5">12 Complete Foundation Chapters</div>
+        </div>
+        <button id="closeDrawerBtn" class="lg:hidden p-2 rounded-lg text-slate-400 hover:text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="tocList" class="flex-1 overflow-y-auto p-3 space-y-1.5">
+        <!-- Populated dynamically by JavaScript -->
+      </nav>
+
+      <div class="p-3.5 border-t border-gold-500/20 bg-navy-950/60 lg:rounded-b-2xl">
+        <div class="flex items-center justify-between text-xs text-slate-300 mb-1.5">
+          <span>Course Completion</span>
+          <span id="sidebarPercentText" class="font-mono font-bold text-gold-400">0%</span>
+        </div>
+        <div class="w-full h-2 bg-navy-800 rounded-full overflow-hidden">
+          <div id="sidebarProgressFill" class="h-full bg-gradient-to-r from-gold-500 to-gold-300 transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN READER STAGE -->
+    <main id="readerContainer" class="flex-1 min-w-0">
+      <!-- Dynamic Cover or Chapter View Injected Here -->
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold-500/20 bg-navy-950/90 mt-12 py-8 px-4 text-center text-xs text-slate-400">
+    <div class="max-w-4xl mx-auto space-y-2">
+      <div class="font-display font-bold text-gold-400 tracking-wider text-sm">FX BOOKVAULT EDITORIAL TEAM</div>
+      <p>Forex Trading for Beginners: The Complete Foundation Guide • Interactive Digital Edition with Video Lessons</p>
+      <p class="text-slate-500 max-w-2xl mx-auto">Educational Disclaimer: Foreign exchange trading involves substantial risk of loss and is not suitable for every investor. All charts, examples, and calculators in this book are for educational study purposes only.</p>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. GLOBAL CURRENCY SYMBOLS & TRADING INSTRUMENTS DATA (CHAPTER 2)
+    // =========================================================================
+    const CURRENCY_DIRECTORY = [
+      { symbol: '$', code: 'USD', name: 'United States Dollar', region: 'United States', category: 'Major', nickname: 'Greenback / Buck', note: 'World primary reserve currency; involved in 88% of all FX trades.' },
+      { symbol: '€', code: 'EUR', name: 'Euro', region: 'Eurozone (20 Nations)', category: 'Major', nickname: 'Fiber (EUR/USD)', note: 'Second most traded currency globally; highly liquid during London/NY sessions.' },
+      { symbol: '£', code: 'GBP', name: 'British Pound Sterling', region: 'United Kingdom', category: 'Major', nickname: 'Cable (GBP/USD)', note: 'Named after the transatlantic telegraph cable; known for strong daily pip swings.' },
+      { symbol: '¥', code: 'JPY', name: 'Japanese Yen', region: 'Japan', category: 'Major', nickname: 'Yen / Ninja (USD/JPY)', note: 'Asia’s primary currency & safe-haven asset; 1 pip = 0.01 (2nd decimal place).' },
+      { symbol: 'Fr', code: 'CHF', name: 'Swiss Franc', region: 'Switzerland', category: 'Major', nickname: 'Swissy', note: 'Safe-haven European currency backed by Swiss financial stability.' },
+      { symbol: 'C$', code: 'CAD', name: 'Canadian Dollar', region: 'Canada', category: 'Major', nickname: 'Loonie', note: 'Commodity-linked currency closely correlated with crude oil prices.' },
+      { symbol: 'A$', code: 'AUD', name: 'Australian Dollar', region: 'Australia', category: 'Major', nickname: 'Aussie', note: 'Sensitive to gold, iron ore exports, and Asian economic growth.' },
+      { symbol: 'NZ$', code: 'NZD', name: 'New Zealand Dollar', region: 'New Zealand', category: 'Major', nickname: 'Kiwi', note: 'Influenced by dairy/agricultural exports and Reserve Bank of NZ rates.' },
+      { symbol: '¥ / 元', code: 'CNH', name: 'Chinese Offshore Yuan', region: 'China', category: 'Exotic', nickname: 'Renminbi (RMB)', note: 'Reflects Asian manufacturing output and global trade flows.' },
+      { symbol: 'S$', code: 'SGD', name: 'Singapore Dollar', region: 'Singapore', category: 'Exotic', nickname: 'Sing Dollar', note: 'Major Southeast Asian financial hub currency.' },
+      { symbol: 'R', code: 'ZAR', name: 'South African Rand', region: 'South Africa', category: 'Exotic', nickname: 'Rand', note: 'High-volatility emerging currency linked to gold and platinum.' },
+      { symbol: 'Mex$', code: 'MXN', name: 'Mexican Peso', region: 'Mexico', category: 'Exotic', nickname: 'Peso', note: 'Most actively traded Latin American currency.' },
+      { symbol: 'kr', code: 'SEK', name: 'Swedish Krona', region: 'Sweden', category: 'Exotic', nickname: 'Stockie', note: 'Scandinavian currency closely tied to European industrial trade.' },
+      { symbol: '₵', code: 'GHS', name: 'Ghanaian Cedi', region: 'Ghana', category: 'Regional', nickname: 'Cedi', note: 'West African currency influenced by gold, cocoa exports, and Bank of Ghana policy.' },
+      { symbol: '₦', code: 'NGN', name: 'Nigerian Naira', region: 'Nigeria', category: 'Regional', nickname: 'Naira', note: 'West African currency driven by crude oil exports and CBN monetary policy.' },
+      { symbol: 'Au', code: 'XAU/USD', name: 'Spot Gold vs US Dollar', region: 'Precious Metal', category: 'Metal', nickname: 'Gold', note: 'Traded on forex terminals; moves sharply during inflation & geopolitical news.' },
+      { symbol: 'Ag', code: 'XAG/USD', name: 'Spot Silver vs US Dollar', region: 'Precious Metal', category: 'Metal', nickname: 'Silver', note: 'Precious and industrial metal with higher percentage volatility than Gold.' }
+    ];
+
+    // =========================================================================
+    // 2. CANDLESTICK PATTERN INTERACTIVE CARDS DATA (CHAPTER 4)
+    // =========================================================================
+    const CANDLE_PATTERNS = [
+      {
+        id: 'doji',
+        name: 'Doji',
+        bias: 'Neutral / Indecision',
+        biasColor: 'text-gold-400 bg-gold-500/15 border-gold-500/30',
+        summary: 'Open and Close prices are virtually identical, creating a cross or plus-sign shape.',
+        psychology: 'Buyers pushed price up and sellers pushed price down, but neither side won by the close. After a long trend, a Doji warns that momentum is stalling.',
+        rule: 'Wait for the very next candle to close above the Doji high (bullish) or below the Doji low (bearish) before entering.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="60" y1="15" x2="60" y2="105" stroke="#f3d266" stroke-width="3"/>
+          <rect x="38" y="58" width="44" height="5" rx="1" fill="#f3d266"/>
+        </svg>`
+      },
+      {
+        id: 'hammer',
+        name: 'Hammer',
+        bias: 'Bullish Reversal',
+        biasColor: 'text-emerald-400 bg-emerald-500/15 border-emerald-500/30',
+        summary: 'Small body near the top with a long lower wick at least 2x the length of the body.',
+        psychology: 'Sellers drove prices sharply downward during the session, but strong buyers stepped in at support and pushed price all the way back up near the open.',
+        rule: 'Most reliable when formed directly on a major Support level after a downward swing.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="60" y1="22" x2="60" y2="106" stroke="#10b981" stroke-width="3"/>
+          <rect x="44" y="24" width="32" height="24" rx="2" fill="#10b981" stroke="#34d399" stroke-width="1.5"/>
+        </svg>`
+      },
+      {
+        id: 'shooting-star',
+        name: 'Shooting Star',
+        bias: 'Bearish Reversal',
+        biasColor: 'text-rose-400 bg-rose-500/15 border-rose-500/30',
+        summary: 'Small body near the bottom with a long upper wick at least 2x the body height.',
+        psychology: 'Buyers attempted a rally to new highs, but sellers overwhelmed them and forced price back down before the candle closed.',
+        rule: 'Look for Shooting Stars at Resistance ceilings or after an overextended rally.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="60" y1="14" x2="60" y2="98" stroke="#ef4444" stroke-width="3"/>
+          <rect x="44" y="72" width="32" height="24" rx="2" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+        </svg>`
+      },
+      {
+        id: 'bullish-engulfing',
+        name: 'Bullish Engulfing',
+        bias: 'Strong Bullish Shift',
+        biasColor: 'text-emerald-400 bg-emerald-500/15 border-emerald-500/30',
+        summary: 'A large green candle whose real body completely covers the prior red candle’s body.',
+        psychology: 'Buyers entered with overwhelming volume, erasing all of the previous candle’s selling losses and flipping short-term control upward.',
+        rule: 'Enter on the close of the engulfing candle with a Stop-Loss tucked below the pattern’s lowest wick.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="42" y1="42" x2="42" y2="86" stroke="#ef4444" stroke-width="2.5"/>
+          <rect x="32" y="48" width="20" height="30" rx="2" fill="#ef4444"/>
+          <line x1="78" y1="20" x2="78" y2="102" stroke="#10b981" stroke-width="3"/>
+          <rect x="65" y="30" width="26" height="60" rx="2" fill="#10b981" stroke="#34d399" stroke-width="1.5"/>
+        </svg>`
+      },
+      {
+        id: 'bearish-engulfing',
+        name: 'Bearish Engulfing',
+        bias: 'Strong Bearish Shift',
+        biasColor: 'text-rose-400 bg-rose-500/15 border-rose-500/30',
+        summary: 'A large red candle whose real body completely swallows the preceding green candle.',
+        psychology: 'Sellers aggressively rejected higher prices, wiping out prior buyer gains and initiating downward momentum.',
+        rule: 'Confirm at key resistance or lower-high pullbacks in a downtrend.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="42" y1="42" x2="42" y2="86" stroke="#10b981" stroke-width="2.5"/>
+          <rect x="32" y="48" width="20" height="30" rx="2" fill="#10b981"/>
+          <line x1="78" y1="20" x2="78" y2="102" stroke="#ef4444" stroke-width="3"/>
+          <rect x="65" y="30" width="26" height="60" rx="2" fill="#ef4444" stroke="#f87171" stroke-width="1.5"/>
+        </svg>`
+      },
+      {
+        id: 'morning-star',
+        name: 'Morning Star',
+        bias: '3-Candle Bullish Bottom',
+        biasColor: 'text-emerald-400 bg-emerald-500/15 border-emerald-500/30',
+        summary: '1) Tall red candle, 2) Small hesitation star candle, 3) Tall green candle closing well into candle 1.',
+        psychology: 'Shows a complete transition from seller dominance to equilibrium and finally to decisive buyer control.',
+        rule: 'One of the highest-probability reversal structures on 4-Hour (H4) and Daily (D1) charts.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="28" y1="24" x2="28" y2="82" stroke="#ef4444" stroke-width="2.5"/>
+          <rect x="20" y="30" width="16" height="44" rx="1.5" fill="#ef4444"/>
+          <line x1="60" y1="74" x2="60" y2="104" stroke="#f3d266" stroke-width="2.5"/>
+          <rect x="52" y="83" width="16" height="12" rx="1.5" fill="#f3d266"/>
+          <line x1="92" y1="24" x2="92" y2="84" stroke="#10b981" stroke-width="2.5"/>
+          <rect x="84" y="32" width="16" height="44" rx="1.5" fill="#10b981"/>
+        </svg>`
+      },
+      {
+        id: 'evening-star',
+        name: 'Evening Star',
+        bias: '3-Candle Bearish Top',
+        biasColor: 'text-rose-400 bg-rose-500/15 border-rose-500/30',
+        summary: '1) Tall green candle, 2) Small hesitation star at the peak, 3) Tall red candle driving downward.',
+        psychology: 'Buyers run out of steam at the top, followed by an immediate wave of institutional selling.',
+        rule: 'Look for the third red candle to close at least halfway down the first green candle’s body.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <line x1="28" y1="38" x2="28" y2="96" stroke="#10b981" stroke-width="2.5"/>
+          <rect x="20" y="46" width="16" height="44" rx="1.5" fill="#10b981"/>
+          <line x1="60" y1="16" x2="60" y2="46" stroke="#f3d266" stroke-width="2.5"/>
+          <rect x="52" y="25" width="16" height="12" rx="1.5" fill="#f3d266"/>
+          <line x1="92" y1="36" x2="92" y2="96" stroke="#ef4444" stroke-width="2.5"/>
+          <rect x="84" y="44" width="16" height="44" rx="1.5" fill="#ef4444"/>
+        </svg>`
+      },
+      {
+        id: 'marubozu',
+        name: 'Marubozu',
+        bias: 'Pure Trend Momentum',
+        biasColor: 'text-sky-400 bg-sky-500/15 border-sky-500/30',
+        summary: 'A long, full-bodied candle with virtually no upper or lower wicks.',
+        psychology: 'Price opened at one extreme and closed at the exact opposite extreme—showing uninterrupted one-sided control.',
+        rule: 'Often marks genuine breakouts out of consolidation ranges or key support/resistance barriers.',
+        svg: `<svg viewBox="0 0 120 120" class="w-full h-28">
+          <rect x="44" y="18" width="32" height="84" rx="2" fill="#10b981" stroke="#34d399" stroke-width="1.5"/>
+        </svg>`
+      }
+    ];
+
+    // =========================================================================
+    // 3. ALL 12 CHAPTERS WITH RICH LESSONS & VERIFIED EMBEDDED YOUTUBE VIDEOS
+    // =========================================================================
+    const CHAPTERS = [
+      {
+        id: 1,
+        title: 'Understanding the Forex Market',
+        subtitle: 'How the $7.5+ trillion daily global currency exchange operates 24 hours a day, 5 days a week.',
+        readTime: '6 min read',
+        keywords: 'forex fx market sessions sydney tokyo london new york overlap bid ask spread central banks otc',
+        videos: [
+          {
+            id: 'wIyZcY6kNuo',
+            title: 'Forex Trading For Beginners — Complete Foundation Course',
+            channel: 'JeaFx',
+            badge: 'Video Lesson 1.1 • Core Market Overview'
+          },
+          {
+            id: 'ZwL11tUfeXg',
+            title: 'How To Start Forex Trading For Beginners Step by Step',
+            channel: 'Jeffrey Benson Forex',
+            badge: 'Video Lesson 1.2 • Beginner Walkthrough'
+          }
+        ],
+        quiz: {
+          question: 'Which trading window produces the highest liquidity and tightest spreads in the Forex market?',
+          options: [
+            'Saturday afternoon when banks are closed',
+            'The London and New York session overlap',
+            'The quiet late-Sydney close'
+          ],
+          answer: 1,
+          explanation: 'When London and New York are open simultaneously, the world’s two largest financial centers trade at once, creating peak volume and tight spreads.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              <strong class="text-gold-400">Forex</strong> (short for <em>foreign exchange</em>, often abbreviated as <strong class="text-gold-400">FX</strong>) is the global marketplace where national currencies are exchanged for one another. Whenever you travel abroad and exchange Dollars (<span class="text-gold-400 font-bold">$</span>) for Euros (<span class="text-gold-400 font-bold">€</span>) or British Pounds (<span class="text-gold-400 font-bold">£</span>), or when a global company imports goods from Japan (<span class="text-gold-400 font-bold">¥</span>), a foreign exchange transaction happens.
+            </p>
+            <p>
+              Unlike the New York Stock Exchange, the forex market has <strong>no single physical building or central trading floor</strong>. Instead, it is an <strong class="text-white">Over-the-Counter (OTC)</strong> global electronic network connecting central banks, commercial banks, institutional funds, corporations, and retail traders like you 24 hours a day, 5 days a week.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs uppercase tracking-wider text-gold-400 font-bold">Daily Volume</div>
+                <div class="text-2xl font-display font-bold text-white mt-1">$7.5+ Trillion</div>
+                <p class="text-xs text-slate-400 mt-1">Deep liquidity means you can enter and exit major currency pairs in milliseconds.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs uppercase tracking-wider text-gold-400 font-bold">Market Hours</div>
+                <div class="text-2xl font-display font-bold text-white mt-1">24 Hours / 5 Days</div>
+                <p class="text-xs text-slate-400 mt-1">Runs continuously from Monday morning in Sydney until Friday evening in New York.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs uppercase tracking-wider text-gold-400 font-bold">Two-Way Opportunity</div>
+                <div class="text-2xl font-display font-bold text-white mt-1">Buy &amp; Sell</div>
+                <p class="text-xs text-slate-400 mt-1">Profit whether a currency rises (Long) or falls (Short) against its paired currency.</p>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400 pt-2">Who Moves the Forex Market?</h3>
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">Participant</th>
+                    <th class="px-4 py-3">Role in the Market</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr>
+                    <td class="px-4 py-3 font-semibold text-white">Central Banks (Fed, ECB, BoE, BoJ)</td>
+                    <td class="px-4 py-3 text-slate-300">Set benchmark interest rates, control inflation, and manage national money supply—the biggest long-term drivers of currency trends.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-semibold text-white">Commercial &amp; Investment Banks</td>
+                    <td class="px-4 py-3 text-slate-300">Form the "Interbank Market," executing massive currency transfers for global trade and providing liquidity to brokers.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-semibold text-white">Multinational Corporations</td>
+                    <td class="px-4 py-3 text-slate-300">Convert overseas revenues back into domestic currency and hedge against sudden exchange rate swings.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-semibold text-white">Retail Traders (You)</td>
+                    <td class="px-4 py-3 text-slate-300">Access live interbank price feeds via regulated brokers on MT4, MT5, or TradingView to trade price movements.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400 pt-2">The Four Global Trading Sessions</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="bg-navy-800/70 border border-navy-600 rounded-2xl p-4">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-white">1. Sydney Session (Pacific)</span>
+                  <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-navy-950 text-gold-400 border border-gold-500/30">21:00 – 06:00 GMT</span>
+                </div>
+                <p class="text-sm text-slate-300 mt-2">Opens the global trading week. Calm liquidity ideal for steady movements in <strong>AUD/USD</strong> and <strong>NZD/USD</strong>.</p>
+              </div>
+              <div class="bg-navy-800/70 border border-navy-600 rounded-2xl p-4">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-white">2. Tokyo Session (Asian)</span>
+                  <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-navy-950 text-gold-400 border border-gold-500/30">00:00 – 09:00 GMT</span>
+                </div>
+                <p class="text-sm text-slate-300 mt-2">Brings strong Asian volume across <strong>USD/JPY</strong>, <strong>EUR/JPY</strong>, and <strong>AUD/JPY</strong>.</p>
+              </div>
+              <div class="bg-navy-800/70 border border-navy-600 rounded-2xl p-4">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-white">3. London Session (European)</span>
+                  <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-navy-950 text-gold-400 border border-gold-500/30">07:00 – 16:00 GMT</span>
+                </div>
+                <p class="text-sm text-slate-300 mt-2">The largest forex trading hub in the world (~43% of global volume). Many major daily trends start here.</p>
+              </div>
+              <div class="bg-navy-800/70 border border-navy-600 rounded-2xl p-4">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-white">4. New York Session (North America)</span>
+                  <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-navy-950 text-gold-400 border border-gold-500/30">12:00 – 21:00 GMT</span>
+                </div>
+                <p class="text-sm text-slate-300 mt-2">Driven by US economic reports and Wall Street opens. The <strong>12:00–16:00 GMT London–NY Overlap</strong> is peak trading time.</p>
+              </div>
+            </div>
+
+            <div class="bg-gold-500/10 border-l-4 border-gold-400 rounded-r-2xl p-4">
+              <div class="font-bold text-gold-300 text-sm">Bid Price, Ask Price &amp; Spread Explained</div>
+              <p class="text-sm text-slate-200 mt-1">
+                Every quote shows two prices: the <strong>Bid</strong> (price at which you can Sell) and the <strong>Ask</strong> (price at which you can Buy). The small difference between them is the <strong>Spread</strong>—the broker’s built-in transaction fee. For example, if EUR/USD is quoted at <code>1.0850 / 1.0851</code>, the spread is <strong>1 pip</strong>.
+              </p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 2,
+        title: 'Currency Pairs, Pips and Lot Sizes',
+        subtitle: 'Master global currency symbols ($ € £ ¥ ₵ ₦), Base vs. Quote pairs, pip math, and lot sizing.',
+        readTime: '8 min read',
+        keywords: 'currency symbols usd eur gbp jpy chf cad aud nzd cnh sgd zar mxn sek ghs ngn xau gold silver pips pipettes lot size standard mini micro calculator',
+        videos: [
+          {
+            id: 'GJ-Bjq1Xvks',
+            title: 'Forex Leverage, Lot Sizes & Pips Explained Clearly',
+            channel: 'The Moving Average',
+            badge: 'Video Lesson 2.1 • Pips & Lot Sizes'
+          },
+          {
+            id: 'vEaLPQ-CVQU',
+            title: 'Easiest Way to Calculate Lot Sizes & Pips for Beginners',
+            channel: 'ApolloFx',
+            badge: 'Video Lesson 2.2 • Practical Lot Math'
+          }
+        ],
+        quiz: {
+          question: 'In the currency pair GBP/USD = 1.2750, what does GBP represent?',
+          options: [
+            'The Quote Currency',
+            'The Base Currency (always equal to 1 unit)',
+            'The Spread Fee'
+          ],
+          answer: 1,
+          explanation: 'The currency on the left (GBP / £) is always the Base Currency equal to 1 unit. Here, £1.00 buys $1.2750.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              In forex, currencies are always traded in <strong class="text-gold-400">pairs</strong> because you simultaneously buy one currency while selling another. Every currency has both a classic typographic symbol (like <span class="text-gold-400 font-bold">$</span>, <span class="text-gold-400 font-bold">€</span>, <span class="text-gold-400 font-bold">£</span>, <span class="text-gold-400 font-bold">¥</span>) and an international three-letter <strong class="text-gold-400">ISO 4217 code</strong>.
+            </p>
+
+            <!-- INTERACTIVE SYMBOL DIRECTORY -->
+            <div class="bg-navy-800/80 border border-gold-500/30 rounded-2xl p-4 sm:p-5">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div>
+                  <h3 class="text-lg font-display font-bold text-gold-400">Global Currency &amp; Trading Symbols Directory</h3>
+                  <p class="text-xs text-slate-400">Filter by category or search any symbol, ISO code, or nickname</p>
+                </div>
+                <div class="flex flex-wrap gap-1.5" id="symbolCategoryBtns">
+                  <button data-cat="All" class="sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-navy-950">All</button>
+                  <button data-cat="Major" class="sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-navy-900 text-slate-300 border border-navy-600">Majors</button>
+                  <button data-cat="Exotic" class="sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-navy-900 text-slate-300 border border-navy-600">Exotics</button>
+                  <button data-cat="Regional" class="sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-navy-900 text-slate-300 border border-navy-600">Regional</button>
+                  <button data-cat="Metal" class="sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-navy-900 text-slate-300 border border-navy-600">Metals</button>
+                </div>
+              </div>
+              <input id="symbolDirectorySearch" type="text" placeholder="Type e.g. EUR, Yen, Gold, Cedi, Naira, £, XAU..." class="w-full mb-3 bg-navy-950 border border-gold-500/25 rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold-400" />
+              <div class="overflow-x-auto max-h-80 overflow-y-auto rounded-xl border border-navy-700">
+                <table class="w-full text-left text-xs sm:text-sm">
+                  <thead class="bg-navy-950 text-gold-400 uppercase text-[11px] sticky top-0">
+                    <tr>
+                      <th class="px-3 py-2.5">Symbol</th>
+                      <th class="px-3 py-2.5">Code</th>
+                      <th class="px-3 py-2.5">Currency / Asset</th>
+                      <th class="px-3 py-2.5">Nickname</th>
+                      <th class="px-3 py-2.5">Trading Profile</th>
+                    </tr>
+                  </thead>
+                  <tbody id="symbolDirectoryBody" class="divide-y divide-navy-800 bg-navy-900/80">
+                    ${CURRENCY_DIRECTORY.map(item => `
+                      <tr class="hover:bg-navy-800/70 transition-colors">
+                        <td class="px-3 py-2.5 font-display font-bold text-lg text-gold-400">${item.symbol}</td>
+                        <td class="px-3 py-2.5 font-mono font-bold text-white">${item.code}</td>
+                        <td class="px-3 py-2.5 text-slate-200">${item.name}<div class="text-[11px] text-slate-400">${item.region}</div></td>
+                        <td class="px-3 py-2.5 text-gold-300 font-medium">${item.nickname}</td>
+                        <td class="px-3 py-2.5 text-slate-300 text-xs">${item.note}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Base Currency vs. Quote Currency</h3>
+            <div class="bg-navy-800/70 border border-navy-600 rounded-2xl p-4 grid sm:grid-cols-2 gap-4">
+              <div>
+                <div class="text-xs uppercase text-gold-400 font-bold">Left Side = Base Currency (1 Unit)</div>
+                <p class="text-sm text-slate-200 mt-1">In <code class="text-gold-300 font-bold">EUR/USD = 1.0900</code>, <strong>EUR (€)</strong> is the Base Currency. One Euro (€1.00) is worth $1.0900 US Dollars.</p>
+              </div>
+              <div>
+                <div class="text-xs uppercase text-gold-400 font-bold">Right Side = Quote Currency</div>
+                <p class="text-sm text-slate-200 mt-1"><strong>USD ($)</strong> is the Quote Currency. If the chart rises from 1.0900 to 1.0950, the Euro strengthened by 50 pips against the Dollar.</p>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Understanding Pips, Pipettes &amp; Lot Sizes</h3>
+            <p>
+              A <strong>Pip</strong> (<em>Percentage in Point</em>) is the standard unit of price movement—the <strong>4th decimal place (0.0001)</strong> on most pairs, and the <strong>2nd decimal place (0.01)</strong> on Japanese Yen pairs (such as USD/JPY). A 5th decimal digit (or 3rd on JPY pairs) is a <strong>Pipette</strong> (1/10th of a pip).
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">Lot Type</th>
+                    <th class="px-4 py-3">Volume</th>
+                    <th class="px-4 py-3">Units</th>
+                    <th class="px-4 py-3">Approx. Pip Value (USD Quote)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr>
+                    <td class="px-4 py-2.5 font-bold text-white">Standard Lot</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">1.00</td>
+                    <td class="px-4 py-2.5">100,000 units</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$10.00 / pip</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-bold text-white">Mini Lot</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">0.10</td>
+                    <td class="px-4 py-2.5">10,000 units</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$1.00 / pip</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-bold text-white">Micro Lot (Best for Beginners)</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">0.01</td>
+                    <td class="px-4 py-2.5">1,000 units</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$0.10 / pip</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-bold text-white">Nano Lot (Cent Accounts)</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">0.001</td>
+                    <td class="px-4 py-2.5">100 units</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$0.01 / pip</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- INTERACTIVE PIP & PROFIT CALCULATOR -->
+            <div class="bg-gradient-to-br from-navy-800 to-navy-950 border border-gold-500/40 rounded-2xl p-5">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-gold-500 text-navy-950 text-xs font-extrabold uppercase">Interactive Tool</span>
+                <h4 class="font-display font-bold text-gold-400 text-base">Live Pip Value &amp; Profit/Loss Simulator</h4>
+              </div>
+              <div class="grid sm:grid-cols-3 gap-3">
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Lot Size (Volume)</label>
+                  <input id="calcLotInput" type="number" step="0.01" min="0.01" value="0.05" class="w-full bg-navy-900 border border-gold-500/30 rounded-xl px-3 py-2 font-mono text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Pips Moved</label>
+                  <input id="calcPipsInput" type="number" step="1" value="30" class="w-full bg-navy-900 border border-gold-500/30 rounded-xl px-3 py-2 font-mono text-white text-sm" />
+                </div>
+                <div class="bg-navy-900/90 border border-gold-500/30 rounded-xl p-3 flex flex-col justify-center">
+                  <div class="text-[11px] text-slate-400">Estimated Gain / Loss</div>
+                  <div id="calcPipResult" class="font-mono text-xl font-bold text-emerald-400">$15.00</div>
+                  <div id="calcPerPipNote" class="text-[11px] text-gold-300 font-mono">$0.50 per pip</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 3,
+        title: 'Leverage and Margin',
+        subtitle: 'Understand how borrowed trading power works—and how to protect your account from Margin Calls.',
+        readTime: '6 min read',
+        keywords: 'leverage margin free margin equity balance margin call stop out 1:100 1:500',
+        videos: [
+          {
+            id: 'hTRF3Ff2YB0',
+            title: 'Mastering Forex Leverage, Pips & Lot Size',
+            channel: 'Blue Edge Financial',
+            badge: 'Video Lesson 3.1 • Leverage & Margin Mechanics'
+          },
+          {
+            id: 'ob-1EaYeTnY',
+            title: 'Forex Pips, Lot Size, Leverage & Spread Explained',
+            channel: 'AB Amrani',
+            badge: 'Video Lesson 3.2 • Margin & Spread Protection'
+          }
+        ],
+        quiz: {
+          question: 'What is "Margin" when you open a leveraged Forex trade?',
+          options: [
+            'A permanent fee charged by your broker',
+            'A temporary good-faith deposit set aside from your balance while the trade is open',
+            'Your guaranteed profit target'
+          ],
+          answer: 1,
+          explanation: 'Margin is a temporary security deposit held while a leveraged position is open. Once you close the trade, that margin is returned to your Free Margin.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              <strong class="text-gold-400">Leverage</strong> allows you to control a larger currency position with a relatively small deposit. For example, with <strong class="text-white">1:100 leverage</strong>, every $1 in your account lets you control $100 in the market—meaning you only need $100 of <strong class="text-gold-400">Margin</strong> to open a $10,000 Mini Lot (0.10) position.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">Leverage Ratio</th>
+                    <th class="px-4 py-3">Margin % Required</th>
+                    <th class="px-4 py-3">Margin for 0.10 Mini Lot ($10,000)</th>
+                    <th class="px-4 py-3">Margin for 0.01 Micro Lot ($1,000)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr>
+                    <td class="px-4 py-2.5 font-mono font-bold text-white">1:30</td>
+                    <td class="px-4 py-2.5">3.33%</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">$333.33</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$33.33</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-mono font-bold text-white">1:50</td>
+                    <td class="px-4 py-2.5">2.00%</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">$200.00</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$20.00</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-mono font-bold text-white">1:100</td>
+                    <td class="px-4 py-2.5">1.00%</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">$100.00</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$10.00</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-2.5 font-mono font-bold text-white">1:500</td>
+                    <td class="px-4 py-2.5">0.20%</td>
+                    <td class="px-4 py-2.5 font-mono text-gold-400">$20.00</td>
+                    <td class="px-4 py-2.5 font-mono text-emerald-400">$2.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Your Five Terminal Metrics</h3>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div class="bg-navy-800/75 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-gold-400 text-sm">1. Balance</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Your cash total from closed trades only. Does not reflect currently open trades.</p>
+              </div>
+              <div class="bg-navy-800/75 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-gold-400 text-sm">2. Equity</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Real-time account value: <code>Balance + Floating Profit − Floating Loss</code>.</p>
+              </div>
+              <div class="bg-navy-800/75 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-gold-400 text-sm">3. Used Margin</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Total collateral locked up to hold your active trades open.</p>
+              </div>
+              <div class="bg-navy-800/75 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-gold-400 text-sm">4. Free Margin</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1"><code>Equity − Used Margin</code>. The buffer available to absorb drawdowns or open new positions.</p>
+              </div>
+            </div>
+
+            <div class="bg-rose-500/10 border-l-4 border-rose-500 rounded-r-2xl p-4">
+              <div class="font-bold text-rose-300 text-sm">Margin Call &amp; Stop-Out Protection</div>
+              <p class="text-sm text-slate-200 mt-1">
+                If open losses push your Equity down to 100% of Used Margin, you receive a <strong>Margin Call</strong> warning. If it drops to the broker’s <strong>Stop-Out level</strong> (typically 50%), the platform automatically closes your losing trades so your account does not go negative. <strong>Golden Rule:</strong> Never open oversized lots just because your broker offers 1:500 leverage.
+              </p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 4,
+        title: 'Candlestick Analysis',
+        subtitle: 'Read price psychology with Bullish & Bearish anatomy and 8 essential reversal & momentum patterns.',
+        readTime: '9 min read',
+        keywords: 'candlestick patterns bullish bearish open high low close wick body doji hammer shooting star engulfing morning star evening star marubozu',
+        videos: [
+          {
+            id: 'tW13N4Hll88',
+            title: 'The Only Candlestick Pattern Guide You’ll Ever Need',
+            channel: 'TradingLab',
+            badge: 'Video Lesson 4.1 • Complete Candlestick Patterns'
+          },
+          {
+            id: 'AOz1YPOKvEs',
+            title: 'How To Read Candlestick Charts Fast & Accurately',
+            channel: 'Wysetrade',
+            badge: 'Video Lesson 4.2 • Live Price Action Reading'
+          }
+        ],
+        quiz: {
+          question: 'What does a long lower wick on a Hammer candle at a support level tell you?',
+          options: [
+            'Sellers are in complete control and price will crash',
+            'Sellers pushed price down, but buyers stepped in aggressively and rejected lower prices',
+            'The market is closed for the weekend'
+          ],
+          answer: 1,
+          explanation: 'A long lower wick shows strong buying rejection: sellers tried to drive price lower, but buyers absorbed the orders and pushed price back near the top of the candle.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              Originated in 18th-century Japan, <strong class="text-gold-400">Japanese Candlesticks</strong> display four key prices inside every single time interval: <strong class="text-white">Open, High, Low, and Close (OHLC)</strong>. Learning to read candlesticks lets you see who is winning the battle between Buyers (Bulls) and Sellers (Bears).
+            </p>
+
+            <!-- ANATOMY DIAGRAM -->
+            <div class="bg-navy-900 border border-gold-500/30 rounded-2xl p-4 sm:p-6">
+              <div class="text-xs uppercase tracking-wider text-gold-400 font-bold mb-3 text-center">Figure 4.1 — Anatomy of Bullish vs. Bearish Candlesticks</div>
+              <svg viewBox="0 0 680 210" class="w-full max-w-2xl mx-auto h-auto">
+                <rect x="0" y="0" width="680" height="210" rx="12" fill="#061026"/>
+                <line x1="340" y1="15" x2="340" y2="195" stroke="#1c3b7d" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+                <!-- BULLISH -->
+                <text x="170" y="28" fill="#34d399" font-size="13" font-weight="bold" text-anchor="middle">BULLISH CANDLE (Close &gt; Open)</text>
+                <line x1="120" y1="45" x2="120" y2="178" stroke="#10b981" stroke-width="3"/>
+                <rect x="102" y="75" width="36" height="72" rx="3" fill="#10b981" stroke="#6ee7b7" stroke-width="1.5"/>
+                <line x1="125" y1="45" x2="175" y2="45" stroke="#64748b" stroke-width="1"/>
+                <text x="182" y="49" fill="#e2e8f0" font-size="11">High Price (Upper Wick)</text>
+                <line x1="142" y1="75" x2="175" y2="75" stroke="#10b981" stroke-width="1"/>
+                <text x="182" y="79" fill="#34d399" font-size="11" font-weight="bold">Close Price (Top of Body)</text>
+                <text x="182" y="114" fill="#94a3b8" font-size="11">Real Body (Buyer Gain)</text>
+                <line x1="142" y1="147" x2="175" y2="147" stroke="#10b981" stroke-width="1"/>
+                <text x="182" y="151" fill="#34d399" font-size="11" font-weight="bold">Open Price (Bottom of Body)</text>
+                <line x1="125" y1="178" x2="175" y2="178" stroke="#64748b" stroke-width="1"/>
+                <text x="182" y="182" fill="#e2e8f0" font-size="11">Low Price (Lower Wick)</text>
+
+                <!-- BEARISH -->
+                <text x="510" y="28" fill="#f87171" font-size="13" font-weight="bold" text-anchor="middle">BEARISH CANDLE (Close &lt; Open)</text>
+                <line x1="460" y1="45" x2="460" y2="178" stroke="#ef4444" stroke-width="3"/>
+                <rect x="442" y="75" width="36" height="72" rx="3" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+                <line x1="465" y1="45" x2="515" y2="45" stroke="#64748b" stroke-width="1"/>
+                <text x="522" y="49" fill="#e2e8f0" font-size="11">High Price (Upper Wick)</text>
+                <line x1="482" y1="75" x2="515" y2="75" stroke="#ef4444" stroke-width="1"/>
+                <text x="522" y="79" fill="#f87171" font-size="11" font-weight="bold">Open Price (Top of Body)</text>
+                <text x="522" y="114" fill="#94a3b8" font-size="11">Real Body (Seller Drop)</text>
+                <line x1="482" y1="147" x2="515" y2="147" stroke="#ef4444" stroke-width="1"/>
+                <text x="522" y="151" fill="#f87171" font-size="11" font-weight="bold">Close Price (Bottom of Body)</text>
+                <line x1="465" y1="178" x2="515" y2="178" stroke="#64748b" stroke-width="1"/>
+                <text x="522" y="182" fill="#e2e8f0" font-size="11">Low Price (Lower Wick)</text>
+              </svg>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Interactive Candlestick Pattern Library</h3>
+            <p class="text-sm text-slate-300">Study the 8 essential patterns below. Remember: never trade a candlestick pattern in isolation—look for it at key Support, Resistance, or trend pullbacks.</p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              ${CANDLE_PATTERNS.map(p => `
+                <div class="bg-navy-800/80 border border-gold-500/25 hover:border-gold-400/60 rounded-2xl p-4 transition-all flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                      <h4 class="font-display font-bold text-white text-base">${p.name}</h4>
+                      <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${p.biasColor}">${p.bias}</span>
+                    </div>
+                    <div class="bg-navy-950/90 rounded-xl p-2 mb-3 border border-navy-700">
+                      ${p.svg}
+                    </div>
+                    <p class="text-xs text-slate-200 mb-2"><strong class="text-gold-300">Structure:</strong> ${p.summary}</p>
+                    <p class="text-xs text-slate-300 mb-2"><strong class="text-gold-300">Psychology:</strong> ${p.psychology}</p>
+                  </div>
+                  <div class="text-[11px] bg-navy-900/90 border border-gold-500/20 rounded-lg p-2.5 text-gold-200 mt-1">
+                    <strong>Confirmation Rule:</strong> ${p.rule}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 5,
+        title: 'Support and Resistance',
+        subtitle: 'Map institutional price floors, ceilings, psychological round numbers, and break-and-retest zones.',
+        readTime: '7 min read',
+        keywords: 'support resistance floor ceiling role reversal break and retest psychological round numbers',
+        videos: [
+          {
+            id: '8-x2S8owxYQ',
+            title: 'How to Master Support & Resistance Levels Properly',
+            channel: 'Brad Goh',
+            badge: 'Video Lesson 5.1 • Drawing Clean Zones'
+          },
+          {
+            id: 'vNzsmCyWV_g',
+            title: 'Master Support & Resistance Trading Strategy',
+            channel: 'JeaFx',
+            badge: 'Video Lesson 5.2 • Bounce & Retest Setups'
+          }
+        ],
+        quiz: {
+          question: 'What happens during "Role Reversal" after price breaks strongly above a Resistance ceiling?',
+          options: [
+            'The broken Resistance level frequently turns into a new Support floor on a pullback',
+            'The chart stops updating for 24 hours',
+            'Support and resistance disappear forever'
+          ],
+          answer: 0,
+          explanation: 'When price breaks above resistance and later pulls back to touch that same zone, buyers step in at the old ceiling—turning broken resistance into new support.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              <strong class="text-gold-400">Support</strong> is a price zone where strong buying demand repeatedly stops price from falling further (a floor). <strong class="text-gold-400">Resistance</strong> is a price zone where strong selling supply repeatedly stops price from rising higher (a ceiling).
+            </p>
+
+            <!-- SVG ROLE REVERSAL DIAGRAM -->
+            <div class="bg-navy-900 border border-gold-500/30 rounded-2xl p-4 sm:p-6">
+              <div class="text-xs uppercase tracking-wider text-gold-400 font-bold mb-3 text-center">Figure 5.1 — Resistance Breakout &amp; Role Reversal Retest</div>
+              <svg viewBox="0 0 660 210" class="w-full max-w-2xl mx-auto h-auto">
+                <rect x="0" y="0" width="660" height="210" rx="12" fill="#061026"/>
+                <!-- Zone Band -->
+                <rect x="30" y="96" width="600" height="16" fill="#d4af37" fill-opacity="0.18"/>
+                <line x1="30" y1="104" x2="630" y2="104" stroke="#f3d266" stroke-width="2" stroke-dasharray="6,4"/>
+                <text x="42" y="90" fill="#f3d266" font-size="11" font-weight="bold">KEY RESISTANCE ZONE</text>
+                <text x="445" y="130" fill="#34d399" font-size="11" font-weight="bold">NEW SUPPORT (ROLE REVERSAL)</text>
+
+                <!-- Price Line -->
+                <polyline points="45,175 110,106 165,155 235,106 285,145 365,45 435,102 535,32" fill="none" stroke="#38bdf8" stroke-width="3"/>
+                <circle cx="110" cy="106" r="4.5" fill="#ef4444"/>
+                <text x="110" y="76" fill="#fca5a5" font-size="10" text-anchor="middle">Rejection 1</text>
+                <circle cx="235" cy="106" r="4.5" fill="#ef4444"/>
+                <text x="235" y="76" fill="#fca5a5" font-size="10" text-anchor="middle">Rejection 2</text>
+                <circle cx="332" cy="84" r="5" fill="#f3d266"/>
+                <text x="300" y="62" fill="#fae38c" font-size="10" font-weight="bold">Breakout!</text>
+                <circle cx="435" cy="102" r="5.5" fill="#10b981"/>
+                <text x="435" y="150" fill="#6ee7b7" font-size="10.5" font-weight="bold" text-anchor="middle">Retest Buy Entry</text>
+              </svg>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="bg-navy-800/75 border border-navy-600 rounded-2xl p-4">
+                <h4 class="font-bold text-gold-400 text-sm">Zones, Not Razor-Thin Lines</h4>
+                <p class="text-sm text-slate-300 mt-1">Treat support and resistance as rectangular <strong>zones</strong> encompassing both candle bodies and wicks, rather than exact single-pip lines.</p>
+              </div>
+              <div class="bg-navy-800/75 border border-navy-600 rounded-2xl p-4">
+                <h4 class="font-bold text-gold-400 text-sm">Psychological Round Numbers</h4>
+                <p class="text-sm text-slate-300 mt-1">Institutional orders cluster at clean levels ending in <code>.00</code> or <code>.50</code> (e.g., <strong>EUR/USD 1.1000</strong> or <strong>USD/JPY 150.00</strong>).</p>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 6,
+        title: 'Market Structure and Price Action',
+        subtitle: 'Identify Uptrends (HH/HL), Downtrends (LH/LL), Ranges, Break of Structure, and Change of Character.',
+        readTime: '7 min read',
+        keywords: 'market structure price action uptrend downtrend higher highs higher lows lower highs lower lows break of structure bos choch',
+        videos: [
+          {
+            id: 'LclxDYccla8',
+            title: 'The Only Market Structure Lesson You’ll Ever Need',
+            channel: 'JeaFx',
+            badge: 'Video Lesson 6.1 • Trend & Structure Mapping'
+          },
+          {
+            id: 'bV7FxNXLeWU',
+            title: 'Market Structure Simplified for Beginners',
+            channel: 'Brad Goh',
+            badge: 'Video Lesson 6.2 • Impulse vs Pullback Waves'
+          }
+        ],
+        quiz: {
+          question: 'What defines a healthy bullish Uptrend in Market Structure?',
+          options: [
+            'Lower Highs (LH) and Lower Lows (LL)',
+            'Higher Highs (HH) and Higher Lows (HL)',
+            'Price moving completely flat inside a narrow box'
+          ],
+          answer: 1,
+          explanation: 'An uptrend is confirmed when buyers push price to successive Higher Highs (HH) while pullbacks stay above previous Higher Lows (HL).'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              <strong class="text-gold-400">Market Structure</strong> is the backbone of price action trading. Before looking at indicators, ask one simple question: <em>Is the market making Higher Highs, Lower Lows, or moving sideways?</em>
+            </p>
+
+            <!-- SVG MARKET STRUCTURE COMPARISON -->
+            <div class="bg-navy-900 border border-gold-500/30 rounded-2xl p-4 sm:p-6">
+              <div class="text-xs uppercase tracking-wider text-gold-400 font-bold mb-3 text-center">Figure 6.1 — Bullish Uptrend (HH/HL) vs. Bearish Downtrend (LH/LL)</div>
+              <svg viewBox="0 0 680 210" class="w-full max-w-2xl mx-auto h-auto">
+                <rect x="0" y="0" width="680" height="210" rx="12" fill="#061026"/>
+                <line x1="340" y1="15" x2="340" y2="195" stroke="#1c3b7d" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+                <!-- UPTREND -->
+                <text x="170" y="26" fill="#34d399" font-size="12.5" font-weight="bold" text-anchor="middle">UPTREND STRUCTURE</text>
+                <polyline points="35,168 95,105 140,140 215,72 255,108 315,42" fill="none" stroke="#10b981" stroke-width="3"/>
+                <circle cx="95" cy="105" r="4" fill="#34d399"/><text x="95" y="93" fill="#6ee7b7" font-size="11" font-weight="bold" text-anchor="middle">HH</text>
+                <circle cx="140" cy="140" r="4" fill="#34d399"/><text x="140" y="158" fill="#6ee7b7" font-size="11" font-weight="bold" text-anchor="middle">HL</text>
+                <circle cx="215" cy="72" r="4" fill="#34d399"/><text x="215" y="60" fill="#6ee7b7" font-size="11" font-weight="bold" text-anchor="middle">HH</text>
+                <circle cx="255" cy="108" r="4" fill="#34d399"/><text x="255" y="126" fill="#6ee7b7" font-size="11" font-weight="bold" text-anchor="middle">HL</text>
+                <circle cx="315" cy="42" r="4" fill="#34d399"/><text x="315" y="32" fill="#6ee7b7" font-size="11" font-weight="bold" text-anchor="middle">HH</text>
+                <text x="170" y="190" fill="#94a3b8" font-size="11" text-anchor="middle">Buy pullbacks at Higher Lows (HL)</text>
+
+                <!-- DOWNTREND -->
+                <text x="510" y="26" fill="#f87171" font-size="12.5" font-weight="bold" text-anchor="middle">DOWNTREND STRUCTURE</text>
+                <polyline points="365,42 425,105 470,72 545,140 585,105 645,170" fill="none" stroke="#ef4444" stroke-width="3"/>
+                <circle cx="425" cy="105" r="4" fill="#f87171"/><text x="425" y="123" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">LL</text>
+                <circle cx="470" cy="72" r="4" fill="#f87171"/><text x="470" y="60" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">LH</text>
+                <circle cx="545" cy="140" r="4" fill="#f87171"/><text x="545" y="158" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">LL</text>
+                <circle cx="585" cy="105" r="4" fill="#f87171"/><text x="585" y="93" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">LH</text>
+                <circle cx="645" cy="170" r="4" fill="#f87171"/><text x="645" y="185" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">LL</text>
+                <text x="510" y="190" fill="#94a3b8" font-size="11" text-anchor="middle">Sell rallies at Lower Highs (LH)</text>
+              </svg>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="bg-navy-800/75 border border-gold-500/25 rounded-2xl p-4">
+                <div class="font-bold text-gold-400">Break of Structure (BoS)</div>
+                <p class="text-sm text-slate-300 mt-1">Occurs when price closes beyond the most recent swing high in an uptrend (or swing low in a downtrend), confirming that the current trend is continuing.</p>
+              </div>
+              <div class="bg-navy-800/75 border border-gold-500/25 rounded-2xl p-4">
+                <div class="font-bold text-gold-400">Change of Character (ChoCH)</div>
+                <p class="text-sm text-slate-300 mt-1">The first early warning sign of a reversal: in an uptrend, price fails to make a new high and breaks below the prior <strong>Higher Low</strong>.</p>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 7,
+        title: 'Technical Indicators',
+        subtitle: 'Use Moving Averages (EMA/SMA), RSI, MACD, and Bollinger Bands as confirmation—never clutter.',
+        readTime: '7 min read',
+        keywords: 'technical indicators moving average ema sma rsi macd bollinger bands atr overbought oversold confluence',
+        videos: [
+          {
+            id: 'rgVdgR1y1Dg',
+            title: 'Beginner Guide to the RSI Indicator',
+            channel: 'Trading 212',
+            badge: 'Video Lesson 7.1 • RSI Momentum & Divergence'
+          },
+          {
+            id: 'hbcCykbX14U',
+            title: 'How to Use the Relative Strength Index (RSI) Effectively',
+            channel: 'Charles Schwab',
+            badge: 'Video Lesson 7.2 • Overbought & Oversold Rules'
+          }
+        ],
+        quiz: {
+          question: 'On a standard 14-period RSI indicator, what do readings above 70 and below 30 indicate?',
+          options: [
+            'Above 70 = Overbought momentum; Below 30 = Oversold momentum',
+            'Above 70 = Market closed; Below 30 = Broker offline',
+            'Exact guaranteed reversal points without confirmation'
+          ],
+          answer: 0,
+          explanation: 'RSI above 70 indicates overbought conditions (avoid chasing buys late), while below 30 indicates oversold conditions (avoid selling late). Always pair RSI with support/resistance.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              <strong class="text-gold-400">Technical Indicators</strong> apply mathematical formulas to historical price data to help visualize trend direction, momentum strength, and volatility. The golden rule for beginners is <strong class="text-white">less is more</strong>: pick 1 or 2 complementary indicators to confirm what price action already shows.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">Indicator &amp; Settings</th>
+                    <th class="px-4 py-3">Category</th>
+                    <th class="px-4 py-3">How Beginners Use It</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Exponential Moving Average (20 &amp; 50 EMA)</td>
+                    <td class="px-4 py-3 text-gold-300">Trend</td>
+                    <td class="px-4 py-3 text-slate-300">Smooths price action and acts as dynamic support/resistance during trending pullbacks.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">200 Simple Moving Average (200 SMA)</td>
+                    <td class="px-4 py-3 text-gold-300">Macro Trend</td>
+                    <td class="px-4 py-3 text-slate-300">Institutional trend filter: price above 200 SMA favors buys; below favors sells.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Relative Strength Index (RSI 14)</td>
+                    <td class="px-4 py-3 text-sky-400">Momentum</td>
+                    <td class="px-4 py-3 text-slate-300">0–100 scale. Above <strong>70</strong> = Overbought; below <strong>30</strong> = Oversold. Spot bullish/bearish divergence at key zones.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">MACD (12, 26, 9)</td>
+                    <td class="px-4 py-3 text-sky-400">Momentum/Trend</td>
+                    <td class="px-4 py-3 text-slate-300">Tracks momentum shifts via signal-line crossovers and histogram expansion.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Bollinger Bands (20, 2) &amp; ATR (14)</td>
+                    <td class="px-4 py-3 text-emerald-400">Volatility</td>
+                    <td class="px-4 py-3 text-slate-300">Bollinger squeezes signal upcoming breakouts; ATR measures average daily pip movement for Stop-Loss sizing.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 8,
+        title: 'Trading Plans and Strategies',
+        subtitle: 'Master Market & Pending Orders plus two complete, repeatable beginner trading blueprints.',
+        readTime: '8 min read',
+        keywords: 'trading plan strategy order types market execution buy limit sell limit buy stop sell stop stop loss take profit pullback',
+        videos: [
+          {
+            id: 'C2qRW9_via4',
+            title: 'Beginners Guide to Support & Resistance Strategy',
+            channel: 'The Trading Channel',
+            badge: 'Video Lesson 8.1 • Complete Rule-Based Strategy'
+          },
+          {
+            id: 'lAEOsQ-oslI',
+            title: 'Complete Beginner to Pro Forex Strategy & Execution',
+            channel: 'JeaFx',
+            badge: 'Video Lesson 8.2 • Top-Down Execution Blueprint'
+          }
+        ],
+        quiz: {
+          question: 'Which pending order automatically buys when price drops down to a lower Support zone?',
+          options: [
+            'Buy Stop',
+            'Buy Limit',
+            'Sell Limit'
+          ],
+          answer: 1,
+          explanation: 'A Buy Limit order is placed below the current market price to catch a bullish bounce at a discounted support level.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              A <strong class="text-gold-400">Trading Plan</strong> eliminates guesswork. Before clicking Buy or Sell, every trade should pass five objective rules: <strong class="text-white">1) Pair &amp; Session, 2) Higher-Timeframe Bias, 3) Key Zone, 4) Candle Trigger, and 5) Pre-defined Stop-Loss &amp; Take-Profit</strong>.
+            </p>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Essential Platform Order Types</h3>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div class="bg-navy-800/80 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-white text-sm">Market Execution (Buy / Sell)</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Opens immediately at the live Ask (Buy) or Bid (Sell) price.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-gold-400 text-sm">Buy Limit &amp; Sell Limit</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Pending orders placed at a <em>more favorable price</em> (e.g., Buy Limit lower at Support; Sell Limit higher at Resistance).</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-sky-400 text-sm">Buy Stop &amp; Sell Stop</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Pending breakout orders placed beyond a barrier to enter only if momentum breaks through.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-xl p-4">
+                <div class="font-bold text-emerald-400 text-sm">Stop-Loss (SL) &amp; Take-Profit (TP)</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Automated safety exits that cap maximum loss and lock in target profits without staring at the screen.</p>
+              </div>
+            </div>
+
+            <div class="bg-navy-800/90 border border-gold-500/35 rounded-2xl p-5 space-y-3">
+              <div class="text-xs uppercase tracking-wider text-gold-400 font-bold">Blueprint #1 • The 4H/1H Trend Pullback Strategy</div>
+              <ol class="list-decimal list-inside space-y-2 text-sm text-slate-200">
+                <li><strong>Identify Trend (H4):</strong> Confirm price is above the 50 EMA with clear Higher Highs and Higher Lows.</li>
+                <li><strong>Wait for Pullback (H1):</strong> Let price retrace back into a prior broken resistance level (now support) or the 50 EMA.</li>
+                <li><strong>Confirm Entry:</strong> Enter a Buy trade only after a Bullish Engulfing or Hammer candle closes at the zone.</li>
+                <li><strong>Manage Risk:</strong> Place Stop-Loss 10–15 pips below the swing low; set Take-Profit at the prior swing high for at least <strong>1:2 Risk-to-Reward</strong>.</li>
+              </ol>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 9,
+        title: 'Risk Management',
+        subtitle: 'Protect your trading capital with the 1% Rule, drawdown recovery math, and an interactive Position Size Calculator.',
+        readTime: '8 min read',
+        keywords: 'risk management 1 percent rule position size calculator drawdown recovery risk to reward stop loss',
+        videos: [
+          {
+            id: 'GJ-Bjq1Xvks',
+            title: 'Position Sizing, Risk & Leverage Management Explained',
+            channel: 'The Moving Average',
+            badge: 'Video Lesson 9.1 • Exact Position Sizing'
+          },
+          {
+            id: 'hTRF3Ff2YB0',
+            title: 'Protecting Your Account with Proper Risk Management',
+            channel: 'Blue Edge Financial',
+            badge: 'Video Lesson 9.2 • Capital Preservation Rules'
+          }
+        ],
+        quiz: {
+          question: 'If a trader loses 50% of a $1,000 account (leaving $500), what percentage gain is required just to recover back to $1,000?',
+          options: [
+            '50%',
+            '100% (must double the remaining account)',
+            '25%'
+          ],
+          answer: 1,
+          explanation: 'Turning $500 back into $1,000 requires gaining $500—which is +100% of your remaining balance. That is why capping risk at 1% per trade is essential.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              Professional traders survive and grow because they treat <strong class="text-gold-400">Risk Management</strong> as their #1 priority. By risking no more than <strong class="text-white">1% of your account balance per trade</strong>, even a rare 10-trade losing streak leaves 90% of your capital intact.
+            </p>
+
+            <!-- INTERACTIVE RISK & POSITION SIZE CALCULATOR -->
+            <div class="bg-gradient-to-br from-navy-800 to-navy-950 border border-gold-500/40 rounded-2xl p-5">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-gold-500 text-navy-950 text-xs font-extrabold uppercase">Interactive Tool</span>
+                <h4 class="font-display font-bold text-gold-400 text-base">FX BookVault Position Size Calculator</h4>
+              </div>
+              <div class="grid sm:grid-cols-4 gap-3">
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Account Balance ($)</label>
+                  <input id="riskBalanceInput" type="number" min="10" value="1000" class="w-full bg-navy-900 border border-gold-500/30 rounded-xl px-3 py-2 font-mono text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Risk Per Trade (%)</label>
+                  <input id="riskPercentInput" type="number" step="0.5" min="0.1" max="10" value="1" class="w-full bg-navy-900 border border-gold-500/30 rounded-xl px-3 py-2 font-mono text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs text-slate-400 mb-1">Stop-Loss (Pips)</label>
+                  <input id="riskSlPipsInput" type="number" min="1" value="25" class="w-full bg-navy-900 border border-gold-500/30 rounded-xl px-3 py-2 font-mono text-white text-sm" />
+                </div>
+                <div class="bg-navy-900/95 border border-gold-500/35 rounded-xl p-3 flex flex-col justify-center">
+                  <div class="text-[11px] text-slate-400">Recommended Lot Size</div>
+                  <div id="riskLotOutput" class="font-mono text-xl font-bold text-gold-400">0.04 lots</div>
+                  <div id="riskDollarOutput" class="text-[11px] text-emerald-400 font-mono">Max Risk: $10.00</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Why Small Losses Matter: Drawdown Recovery Table</h3>
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">Account Drawdown</th>
+                    <th class="px-4 py-3">Remaining Balance (from $1,000)</th>
+                    <th class="px-4 py-3">Gain Required to Break Even</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr><td class="px-4 py-2.5">10% Loss</td><td class="px-4 py-2.5 font-mono">$900</td><td class="px-4 py-2.5 font-mono text-emerald-400">+11.1%</td></tr>
+                  <tr><td class="px-4 py-2.5">25% Loss</td><td class="px-4 py-2.5 font-mono">$750</td><td class="px-4 py-2.5 font-mono text-gold-400">+33.3%</td></tr>
+                  <tr><td class="px-4 py-2.5">50% Loss</td><td class="px-4 py-2.5 font-mono">$500</td><td class="px-4 py-2.5 font-mono text-amber-400">+100.0%</td></tr>
+                  <tr><td class="px-4 py-2.5">80% Loss</td><td class="px-4 py-2.5 font-mono">$200</td><td class="px-4 py-2.5 font-mono text-rose-400">+400.0%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 10,
+        title: 'Trading Psychology',
+        subtitle: 'Conquer FOMO, Revenge Trading, Overtrading, and emotional bias with structured daily routines.',
+        readTime: '6 min read',
+        keywords: 'trading psychology mindset fomo revenge trading overtrading discipline journal emotions fear greed',
+        videos: [
+          {
+            id: 'YfhHuqUMz3U',
+            title: 'Trading Psychology & The 5 Rules Every Trader Must Follow',
+            channel: 'The Moving Average',
+            badge: 'Video Lesson 10.1 • Emotional Discipline'
+          },
+          {
+            id: 'ICeHYLSXgYI',
+            title: 'Master Trading Psychology with Rande Howell',
+            channel: 'Words of Rizdom',
+            badge: 'Video Lesson 10.2 • Performance Mindset'
+          }
+        ],
+        quiz: {
+          question: 'What is the healthiest response immediately after taking a planned 1% Stop-Loss?',
+          options: [
+            'Immediately double your lot size on the next candle to win the money back',
+            'Step away for 15–30 minutes, log the trade in your journal, and wait for your next valid A+ setup',
+            'Delete your Stop-Loss on future trades'
+          ],
+          answer: 1,
+          explanation: 'Stepping away prevents Revenge Trading—the #1 emotional account killer—and keeps your mindset objective for the next valid setup.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              Even the best strategy fails if fear or greed hijacks your finger on the mouse. Mastering <strong class="text-gold-400">Trading Psychology</strong> means accepting that individual losses are normal business expenses—just like rent for a shop owner.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="bg-navy-800/80 border border-navy-600 rounded-2xl p-4">
+                <div class="font-bold text-rose-400 text-sm">Trap 1: FOMO (Fear of Missing Out)</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Chasing a massive green candle after it has already moved 60 pips. <strong>Fix:</strong> Wait for a pullback; another opportunity always comes.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-2xl p-4">
+                <div class="font-bold text-rose-400 text-sm">Trap 2: Revenge Trading</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Forcing an impulsive trade right after a loss to "get even." <strong>Fix:</strong> Enforce a 2-loss daily limit and walk away.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-2xl p-4">
+                <div class="font-bold text-rose-400 text-sm">Trap 3: Widening Your Stop-Loss</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Dragging your Stop-Loss further away hoping price turns around. <strong>Fix:</strong> Set SL once at entry and never widen it.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-navy-600 rounded-2xl p-4">
+                <div class="font-bold text-emerald-400 text-sm">Habit: Keep a Screenshot Journal</div>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">Save a "Before &amp; After" chart screenshot of every trade. Reviewing 20 trades quickly reveals your strongest setups.</p>
+              </div>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 11,
+        title: 'Economic News and Fundamentals',
+        subtitle: 'Navigate Interest Rates, CPI Inflation, US Non-Farm Payrolls (NFP), and Economic Calendars safely.',
+        readTime: '6 min read',
+        keywords: 'economic news fundamentals nfp non farm payrolls cpi inflation fomc interest rates gdp calendar',
+        videos: [
+          {
+            id: 'ZwL11tUfeXg',
+            title: 'Forex Sessions, Liquidity & Market Drivers Explained',
+            channel: 'Jeffrey Benson Forex',
+            badge: 'Video Lesson 11.1 • Macro Drivers & Timing'
+          },
+          {
+            id: 'wIyZcY6kNuo',
+            title: 'Understanding Market Fundamentals & Volatility Windows',
+            channel: 'JeaFx',
+            badge: 'Video Lesson 11.2 • Navigating News Releases'
+          }
+        ],
+        quiz: {
+          question: 'When is the US Non-Farm Payrolls (NFP) employment report typically released?',
+          options: [
+            'The first Friday of every month at 8:30 AM EST',
+            'Every Sunday evening at midnight',
+            'Once every five years'
+          ],
+          answer: 0,
+          explanation: 'US NFP is released on the first Friday of each month and routinely triggers rapid volatility and spread widening across USD pairs and Gold (XAU/USD).'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              While technical analysis shows <em>where</em> to enter, <strong class="text-gold-400">Fundamental Analysis</strong> explains <em>why</em> currencies trend for weeks or months. Global money flows toward currencies offering higher interest rates and stronger economic growth.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-gold-500/25">
+              <table class="w-full text-left text-sm">
+                <thead class="bg-navy-800 text-gold-300 uppercase text-xs">
+                  <tr>
+                    <th class="px-4 py-3">High-Impact Release</th>
+                    <th class="px-4 py-3">Primary Impact</th>
+                    <th class="px-4 py-3">Why It Moves the Market</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-navy-700 bg-navy-900/60">
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Central Bank Rate Decisions (FOMC, ECB, BoE, BoJ)</td>
+                    <td class="px-4 py-3 font-mono text-gold-400">USD, EUR, GBP, JPY</td>
+                    <td class="px-4 py-3 text-slate-300">Rate hikes attract foreign capital and strengthen a currency; rate cuts typically weaken it.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Consumer Price Index (CPI Inflation)</td>
+                    <td class="px-4 py-3 font-mono text-gold-400">All Majors &amp; Gold</td>
+                    <td class="px-4 py-3 text-slate-300">High inflation pressures central banks to raise or hold interest rates high.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">US Non-Farm Payrolls (NFP)</td>
+                    <td class="px-4 py-3 font-mono text-gold-400">USD ($) &amp; XAU/USD</td>
+                    <td class="px-4 py-3 text-slate-300">Monthly US job creation report (1st Friday of month); triggers sharp spikes and spread widening.</td>
+                  </tr>
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-white">Gross Domestic Product (GDP)</td>
+                    <td class="px-4 py-3 font-mono text-gold-400">All Majors</td>
+                    <td class="px-4 py-3 text-slate-300">Measures overall national economic growth or contraction.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="bg-gold-500/10 border-l-4 border-gold-400 rounded-r-2xl p-4">
+              <div class="font-bold text-gold-300 text-sm">Beginner News Safety Rule</div>
+              <p class="text-sm text-slate-200 mt-1">
+                Check an Economic Calendar (such as Forex Factory) every morning before trading. Avoid opening brand-new trades <strong>15 minutes before and 15 minutes after</strong> red-folder high-impact releases so you are not caught in sudden spread spikes.
+              </p>
+            </div>
+          </div>
+        `
+      },
+      {
+        id: 12,
+        title: 'Backtesting and Broker Safety',
+        subtitle: 'Test your strategy across 100+ historical setups and verify Tier-1 regulated brokers before depositing.',
+        readTime: '7 min read',
+        keywords: 'backtesting demo account broker safety regulation fca asic nfa cysec segregated funds scams',
+        videos: [
+          {
+            id: '_YVQN6_nkfs',
+            title: 'Backtesting, Brokers & Demo-to-Live Trading Course',
+            channel: 'Jason Graystone',
+            badge: 'Video Lesson 12.1 • Backtesting & Broker Selection'
+          },
+          {
+            id: 'IK5zq1cG4mQ',
+            title: '10 Things I Wish I Knew Before Starting Forex Trading',
+            channel: 'Jeffrey Benson Forex',
+            badge: 'Video Lesson 12.2 • Avoiding Beginner Traps & Scams'
+          }
+        ],
+        quiz: {
+          question: 'How should you verify whether a Forex broker is genuinely regulated?',
+          options: [
+            'Trust screenshots sent in a social media direct message',
+            'Look up the broker’s license number directly on the official regulator’s public registry (such as FCA, ASIC, or NFA)',
+            'Deposit a large sum immediately to test their customer support'
+          ],
+          answer: 1,
+          explanation: 'Always verify the firm’s registration number and official domain directly on the government regulator’s website before opening a live account.'
+        },
+        renderContent: () => `
+          <div class="space-y-6 text-slate-200 leading-relaxed">
+            <p class="text-base sm:text-lg text-slate-100">
+              Before risking a single real dollar, build unshakeable evidence through <strong class="text-gold-400">Backtesting</strong>, <strong class="text-white">Demo Trading</strong>, and strict <strong class="text-gold-400">Broker Verification</strong>.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs font-bold text-gold-400 uppercase">Phase 1 • Backtest</div>
+                <div class="font-bold text-white mt-1">100 Historical Trades</div>
+                <p class="text-xs text-slate-300 mt-1">Use TradingView Bar Replay to test your exact rules over past months and log your win rate &amp; R:R.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs font-bold text-gold-400 uppercase">Phase 2 • Demo Practice</div>
+                <div class="font-bold text-white mt-1">4–8 Weeks Live Feed</div>
+                <p class="text-xs text-slate-300 mt-1">Practice on a realistic demo balance (e.g., $500 or $1,000) until you execute with zero rule violations.</p>
+              </div>
+              <div class="bg-navy-800/80 border border-gold-500/25 rounded-2xl p-4">
+                <div class="text-xs font-bold text-gold-400 uppercase">Phase 3 • Small Live</div>
+                <div class="font-bold text-white mt-1">0.01 Micro Lots</div>
+                <p class="text-xs text-slate-300 mt-1">Transition to a small live account trading micro lots to master real-money emotions safely.</p>
+              </div>
+            </div>
+
+            <h3 class="text-xl font-display font-bold text-gold-400">Broker Safety &amp; Anti-Scam Checklist</h3>
+            <div class="bg-navy-800/80 border border-gold-500/30 rounded-2xl p-5 space-y-2.5 text-sm">
+              <div class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Tier-1 Regulation:</strong> Verify license numbers directly on official sites such as the <strong>FCA (UK)</strong>, <strong>ASIC (Australia)</strong>, <strong>CFTC/NFA (USA)</strong>, <strong>FINMA (Switzerland)</strong>, or <strong>CySEC (EU)</strong>.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Segregated Client Accounts &amp; Negative Balance Protection:</strong> Client deposits must be kept separate from company operating funds, and you must never owe more than your deposit.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Test Deposits &amp; Withdrawals Early:</strong> Make a small deposit and test a withdrawal early to confirm fast, transparent processing.</span>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="text-rose-400 font-bold">✕</span>
+                <span><strong>Avoid "Guaranteed Return" Account Managers:</strong> No legitimate trader or broker can guarantee fixed daily or weekly profits. Keep 100% control of your own trading account.</span>
+              </div>
+            </div>
+          </div>
+        `
+      }
+    ];
+
+    // =========================================================================
+    // 4. APPLICATION STATE & LOCALSTORAGE PROGRESS TRACKER
+    // =========================================================================
+    let currentView = 'cover'; // 'cover' or chapter id 1..12
+    let completedChapters = JSON.parse(localStorage.getItem('fx_bookvault_completed') || '[]');
+
+    function saveProgress() {
+      localStorage.setItem('fx_bookvault_completed', JSON.stringify(completedChapters));
+      updateProgressUI();
+    }
+
+    function toggleChapterComplete(chapterId) {
+      if (completedChapters.includes(chapterId)) {
+        completedChapters = completedChapters.filter(id => id !== chapterId);
+      } else {
+        completedChapters.push(chapterId);
+      }
+      saveProgress();
+      renderSidebar();
+      renderCurrentView();
+    }
+
+    function updateProgressUI() {
+      const count = completedChapters.length;
+      const pct = Math.round((count / CHAPTERS.length) * 100);
+      document.getElementById('progressCountText').textContent = `${count}/${CHAPTERS.length}`;
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+      document.getElementById('sidebarPercentText').textContent = `${pct}%`;
+      document.getElementById('sidebarProgressFill').style.width = `${pct}%`;
+    }
+
+    // =========================================================================
+    // 5. SIDEBAR & NAVIGATION RENDERING
+    // =========================================================================
+    function renderSidebar() {
+      const tocList = document.getElementById('tocList');
+      const isCoverActive = currentView === 'cover';
+
+      let html = `
+        <button onclick="navigateTo('cover')" class="w-full text-left px-3.5 py-2.5 rounded-xl flex items-center gap-3 transition-all ${
+          isCoverActive
+            ? 'bg-gradient-to-r from-gold-500/25 to-gold-500/5 border border-gold-400/50 text-gold-300 font-semibold'
+            : 'hover:bg-navy-800/80 text-slate-300 border border-transparent'
+        }">
+          <span class="w-7 h-7 rounded-lg bg-gold-500/20 border border-gold-500/40 flex items-center justify-center text-gold-400 text-xs font-bold shrink-0">★</span>
+          <div class="truncate">
+            <div class="text-xs font-bold uppercase tracking-wider">Book Cover &amp; Overview</div>
+            <div class="text-[11px] text-slate-400 truncate">FX BookVault Edition</div>
+          </div>
+        </button>
+      `;
+
+      CHAPTERS.forEach(ch => {
+        const active = currentView === ch.id;
+        const done = completedChapters.includes(ch.id);
+        html += `
+          <button onclick="navigateTo(${ch.id})" class="w-full text-left px-3.5 py-2.5 rounded-xl flex items-center gap-3 transition-all ${
+            active
+              ? 'bg-gradient-to-r from-gold-500/25 to-gold-500/5 border border-gold-400/50 text-white font-semibold'
+              : 'hover:bg-navy-800/80 text-slate-300 border border-transparent'
+          }">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-mono font-bold shrink-0 ${
+              done
+                ? 'bg-emerald-500/20 border border-emerald-400/50 text-emerald-300'
+                : active
+                  ? 'bg-gold-500 text-navy-950'
+                  : 'bg-navy-800 border border-navy-600 text-gold-400'
+            }">${done ? '✓' : ch.id}</span>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs sm:text-[13px] truncate ${active ? 'text-gold-300' : ''}">${ch.title}</div>
+              <div class="text-[10px] text-slate-400 flex items-center gap-1.5 mt-0.5">
+                <span>2 Videos</span>
+                <span>•</span>
+                <span>${ch.readTime}</span>
+              </div>
+            </div>
+          </button>
+        `;
+      });
+
+      tocList.innerHTML = html;
+    }
+
+    function navigateTo(target) {
+      currentView = target;
+      closeMobileDrawer();
+      renderSidebar();
+      renderCurrentView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 6. COVER PAGE & CHAPTER VIEW RENDERERS
+    // =========================================================================
+    function renderCoverPage() {
+      const learnItems = [
+        'Understanding the Forex Market',
+        'Currency Pairs, Pips and Lot Sizes',
+        'Leverage and Margin',
+        'Candlestick Analysis',
+        'Support and Resistance',
+        'Market Structure and Price Action',
+        'Technical Indicators',
+        'Trading Plans and Strategies',
+        'Risk Management',
+        'Trading Psychology',
+        'Economic News and Fundamentals',
+        'Backtesting and Broker Safety'
+      ];
+
+      return `
+        <div class="space-y-8">
+          <!-- LUXURY DIGITAL BOOK COVER HERO -->
+          <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 gold-border-glow world-dot-grid p-6 sm:p-10 lg:p-12">
+            <!-- Decorative Rising Candlestick Backdrop -->
+            <div class="hidden xl:flex items-end gap-2.5 opacity-20 absolute right-10 bottom-28 pointer-events-none">
+              <div class="w-3 h-14 bg-emerald-400 rounded-xs"></div>
+              <div class="w-3 h-10 bg-rose-500 rounded-xs mb-4"></div>
+              <div class="w-3 h-20 bg-emerald-400 rounded-xs mb-2"></div>
+              <div class="w-3 h-16 bg-emerald-400 rounded-xs mb-8"></div>
+              <div class="w-3 h-12 bg-rose-500 rounded-xs mb-10"></div>
+              <div class="w-3 h-24 bg-emerald-400 rounded-xs mb-12"></div>
+              <div class="w-3 h-28 bg-emerald-400 rounded-xs mb-16"></div>
+            </div>
+
+            <div class="relative z-10 max-w-4xl mx-auto text-center">
+              <!-- Crest & Brand -->
+              <div class="inline-flex flex-col items-center mb-4">
+                <svg viewBox="0 0 80 54" class="w-16 h-11 mb-2 drop-shadow">
+                  <defs>
+                    <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fae38c"/>
+                      <stop offset="50%" stop-color="#d4af37"/>
+                      <stop offset="100%" stop-color="#9e7b18"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="29" y="8" width="5" height="17" rx="1" fill="url(#crestGold)"/>
+                  <rect x="37.5" y="2" width="5" height="23" rx="1" fill="url(#crestGold)"/>
+                  <rect x="46" y="12" width="5" height="13" rx="1" fill="url(#crestGold)"/>
+                  <path d="M40 31 C28 22, 10 22, 3 28 L3 47 C12 41, 28 41, 40 49 C52 41, 68 41, 77 47 L77 28 C70 22, 52 22, 40 31 Z" fill="url(#crestGold)"/>
+                </svg>
+                <div class="flex items-center gap-3">
+                  <span class="h-px w-10 bg-gradient-to-r from-transparent to-gold-400"></span>
+                  <span class="font-display font-bold tracking-[0.22em] text-gold-400 text-sm sm:text-base">FX BOOKVAULT</span>
+                  <span class="h-px w-10 bg-gradient-to-l from-transparent to-gold-400"></span>
+                </div>
+              </div>
+
+              <!-- Main Title -->
+              <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-none gold-gradient-text drop-shadow">
+                FOREX TRADING
+              </h1>
+              <div class="font-display font-extrabold text-xl sm:text-3xl tracking-wider text-white mt-2">
+                FOR BEGINNERS
+              </div>
+
+              <!-- Gold Banner -->
+              <div class="my-5 inline-block px-6 sm:px-10 py-2.5 rounded-xl bg-gradient-to-r from-gold-600 via-gold-400 to-gold-600 text-navy-950 font-display font-extrabold text-sm sm:text-lg shadow-lg border border-gold-300">
+                The Complete Foundation Guide
+              </div>
+
+              <p class="text-base sm:text-lg italic text-slate-200 max-w-2xl mx-auto">
+                A practical, risk-aware introduction for <span class="text-gold-300 font-semibold">beginner</span> and <span class="text-gold-300 font-semibold">intermediate</span> traders — now with <strong class="text-white not-italic">24 embedded video lessons</strong> &amp; interactive tools.
+              </p>
+
+              <!-- Glowing Gold Currency Symbols -->
+              <div class="flex items-center justify-center gap-5 sm:gap-8 my-6 font-display font-black text-3xl sm:text-5xl gold-gradient-text select-none">
+                <span class="drop-shadow-[0_4px_16px_rgba(212,175,55,0.45)]">$</span>
+                <span class="drop-shadow-[0_4px_16px_rgba(212,175,55,0.45)]">€</span>
+                <span class="drop-shadow-[0_4px_16px_rgba(212,175,55,0.45)]">£</span>
+                <span class="drop-shadow-[0_4px_16px_rgba(212,175,55,0.45)]">¥</span>
+              </div>
+
+              <!-- Primary CTAs -->
+              <div class="flex flex-wrap items-center justify-center gap-3.5 mt-4">
+                <button onclick="navigateTo(1)" class="gold-btn px-7 py-3.5 rounded-2xl text-sm sm:text-base flex items-center gap-2 shadow-xl">
+                  <span>Start Reading Chapter 1</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </button>
+                <button onclick="navigateTo(2)" class="px-6 py-3.5 rounded-2xl text-sm sm:text-base font-semibold bg-navy-800/90 hover:bg-navy-700 text-gold-300 border border-gold-500/40">
+                  Explore Currency Symbols ($ € £ ¥)
+                </button>
+              </div>
+            </div>
+
+            <!-- What You'll Learn Box -->
+            <div class="relative z-10 mt-10 bg-navy-950/85 border border-gold-500/35 rounded-2xl p-5 sm:p-6 max-w-4xl mx-auto">
+              <div class="inline-block px-4 py-1 rounded-lg bg-gradient-to-r from-gold-500 to-gold-400 text-navy-950 font-bold text-xs sm:text-sm mb-4">
+                What You’ll Learn Inside (Click Any Topic to Jump Straight In):
+              </div>
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                ${learnItems.map((item, idx) => `
+                  <button onclick="navigateTo(${idx + 1})" class="flex items-center gap-2.5 text-left p-2 rounded-xl hover:bg-navy-800/90 transition-colors group">
+                    <span class="w-5 h-5 rounded-md bg-gold-500 text-navy-950 flex items-center justify-center text-xs font-extrabold shrink-0">✓</span>
+                    <span class="text-xs sm:text-sm text-slate-200 group-hover:text-gold-300 font-medium">${item}</span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderChapterPage(chapterId) {
+      const ch = CHAPTERS.find(c => c.id === chapterId);
+      if (!ch) return renderCoverPage();
+
+      const isCompleted = completedChapters.includes(ch.id);
+      const prevTarget = ch.id === 1 ? 'cover' : ch.id - 1;
+      const nextTarget = ch.id === CHAPTERS.length ? null : ch.id + 1;
+
+      return `
+        <article class="bg-navy-900/85 backdrop-blur-md rounded-3xl gold-border-glow overflow-hidden">
+          <!-- Chapter Header Banner -->
+          <div class="bg-gradient-to-r from-navy-950 via-navy-800 to-navy-950 border-b border-gold-500/30 p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/40 text-gold-400 font-mono text-xs font-bold uppercase tracking-wider">
+                Chapter ${ch.id} of ${CHAPTERS.length} • ${ch.readTime}
+              </span>
+              <button
+                onclick="toggleChapterComplete(${ch.id})"
+                class="px-3.5 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 border transition-all ${
+                  isCompleted
+                    ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                    : 'bg-navy-800 border-gold-500/35 text-gold-300 hover:bg-navy-700'
+                }"
+              >
+                <span>${isCompleted ? '✓ Completed' : '○ Mark Chapter Complete'}</span>
+              </button>
+            </div>
+            <h1 class="font-display font-extrabold text-2xl sm:text-4xl gold-gradient-text leading-tight">
+              ${ch.title}
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 mt-2 max-w-3xl">
+              ${ch.subtitle}
+            </p>
+          </div>
+
+          <!-- Chapter Body -->
+          <div class="p-6 sm:p-8 space-y-8">
+            ${ch.renderContent()}
+
+            <!-- EMBEDDED PLAYABLE VIDEO LESSONS SECTION -->
+            <section class="pt-4 border-t border-gold-500/25">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-widest text-gold-400">Interactive Video Classroom</span>
+                  <h3 class="font-display font-bold text-xl text-white">Chapter ${ch.id} Embedded Video Lessons</h3>
+                </div>
+                <span class="text-xs text-slate-400">Play directly inside the book or open on YouTube</span>
+              </div>
+
+              <div class="grid md:grid-cols-2 gap-5">
+                ${ch.videos.map(v => `
+                  <div class="bg-navy-950 border border-gold-500/30 rounded-2xl overflow-hidden shadow-lg flex flex-col">
+                    <div class="aspect-video w-full bg-black">
+                      <iframe
+                        class="w-full h-full"
+                        src="https://www.youtube-nocookie.com/embed/${v.id}"
+                        title="${v.title}"
+                        loading="lazy"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen
+                      ></iframe>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+                      <div>
+                        <div class="text-[11px] font-mono text-gold-400 font-semibold">${v.badge}</div>
+                        <h4 class="font-bold text-sm text-white mt-0.5 leading-snug">${v.title}</h4>
+                        <div class="text-xs text-slate-400 mt-0.5">Instructor: ${v.channel}</div>
+                      </div>
+                      <a
+                        href="https://www.youtube.com/watch?v=${v.id}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 text-xs font-semibold text-gold-300 hover:text-gold-200 mt-1"
+                      >
+                        <span>Watch on YouTube</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+
+            <!-- INTERACTIVE CHAPTER CHECKPOINT QUIZ -->
+            <section class="bg-navy-950/90 border border-gold-500/35 rounded-2xl p-5 sm:p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-gold-500/20 border border-gold-500/40 text-gold-300 text-xs font-bold uppercase">Quick Knowledge Check</span>
+              </div>
+              <p class="font-semibold text-white text-sm sm:text-base mb-3">${ch.quiz.question}</p>
+              <div class="space-y-2" id="quizOptionsContainer">
+                ${ch.quiz.options.map((opt, idx) => `
+                  <button
+                    onclick="checkQuizAnswer(${ch.id}, ${idx})"
+                    class="quiz-opt-btn w-full text-left px-4 py-3 rounded-xl bg-navy-800/90 hover:bg-navy-700 border border-navy-600 text-xs sm:text-sm text-slate-200 transition-all"
+                  >
+                    <span class="font-mono font-bold text-gold-400 mr-2">${String.fromCharCode(65 + idx)}.</span> ${opt}
+                  </button>
+                `).join('')}
+              </div>
+              <div id="quizFeedbackBox" class="hidden mt-3 p-3.5 rounded-xl text-xs sm:text-sm"></div>
+            </section>
+
+            <!-- PREVIOUS / NEXT CHAPTER NAVIGATION -->
+            <div class="pt-4 border-t border-gold-500/20 flex flex-wrap items-center justify-between gap-3">
+              <button
+                onclick="navigateTo(${typeof prevTarget === 'string' ? `'${prevTarget}'` : prevTarget})"
+                class="px-5 py-3 rounded-2xl bg-navy-800 hover:bg-navy-700 border border-gold-500/30 text-gold-300 text-xs sm:text-sm font-semibold flex items-center gap-2"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11 17l-5-5m0 0l5-5m-5 5h12" />
+                </svg>
+                <span>${prevTarget === 'cover' ? 'Back to Book Cover' : `Previous: Chapter ${prevTarget}`}</span>
+              </button>
+
+              ${
+                nextTarget
+                  ? `<button
+                      onclick="navigateTo(${nextTarget})"
+                      class="gold-btn px-6 py-3 rounded-2xl text-xs sm:text-sm flex items-center gap-2"
+                    >
+                      <span>Next: Chapter ${nextTarget}</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                      </svg>
+                    </button>`
+                  : `<button
+                      onclick="navigateTo('cover')"
+                      class="gold-btn px-6 py-3 rounded-2xl text-xs sm:text-sm flex items-center gap-2"
+                    >
+                      <span>★ Course Complete — Return to Cover</span>
+                    </button>`
+              }
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderCurrentView() {
+      const container = document.getElementById('readerContainer');
+      if (currentView === 'cover') {
+        container.innerHTML = renderCoverPage();
+      } else {
+        container.innerHTML = renderChapterPage(currentView);
+        attachChapterInteractiveListeners();
+      }
+    }
+
+    // =========================================================================
+    // 7. INTERACTIVE WIDGET LISTENERS (CALCULATORS, SYMBOL FILTER, QUIZZES)
+    // =========================================================================
+    function attachChapterInteractiveListeners() {
+      // Chapter 2: Pip Calculator
+      const lotInput = document.getElementById('calcLotInput');
+      const pipsInput = document.getElementById('calcPipsInput');
+      if (lotInput && pipsInput) {
+        const updatePipCalc = () => {
+          const lots = Math.max(0, parseFloat(lotInput.value) || 0);
+          const pips = parseFloat(pipsInput.value) || 0;
+          const perPip = lots * 10;
+          const total = perPip * pips;
+          document.getElementById('calcPipResult').textContent = `${total >= 0 ? '$' : '-$'}${Math.abs(total).toFixed(2)}`;
+          document.getElementById('calcPipResult').className = `font-mono text-xl font-bold ${total >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+          document.getElementById('calcPerPipNote').textContent = `$${perPip.toFixed(2)} per pip`;
+        };
+        lotInput.addEventListener('input', updatePipCalc);
+        pipsInput.addEventListener('input', updatePipCalc);
+      }
+
+      // Chapter 2: Symbol Directory Filter & Search
+      const symSearch = document.getElementById('symbolDirectorySearch');
+      const catBtns = document.querySelectorAll('.sym-cat-btn');
+      if (symSearch && catBtns.length) {
+        let activeCat = 'All';
+        const filterSymbols = () => {
+          const q = symSearch.value.trim().toLowerCase();
+          const filtered = CURRENCY_DIRECTORY.filter(item => {
+            const matchesCat = activeCat === 'All' || item.category === activeCat;
+            const hay = `${item.symbol} ${item.code} ${item.name} ${item.region} ${item.nickname} ${item.note}`.toLowerCase();
+            return matchesCat && hay.includes(q);
+          });
+          document.getElementById('symbolDirectoryBody').innerHTML = filtered.length
+            ? filtered.map(item => `
+              <tr class="hover:bg-navy-800/70 transition-colors">
+                <td class="px-3 py-2.5 font-display font-bold text-lg text-gold-400">${item.symbol}</td>
+                <td class="px-3 py-2.5 font-mono font-bold text-white">${item.code}</td>
+                <td class="px-3 py-2.5 text-slate-200">${item.name}<div class="text-[11px] text-slate-400">${item.region}</div></td>
+                <td class="px-3 py-2.5 text-gold-300 font-medium">${item.nickname}</td>
+                <td class="px-3 py-2.5 text-slate-300 text-xs">${item.note}</td>
+              </tr>
+            `).join('')
+            : `<tr><td colspan="5" class="px-4 py-6 text-center text-slate-400">No matching currency symbols found.</td></tr>`;
+        };
+
+        symSearch.addEventListener('input', filterSymbols);
+        catBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeCat = btn.getAttribute('data-cat');
+            catBtns.forEach(b => {
+              b.className = b === btn
+                ? 'sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-navy-950'
+                : 'sym-cat-btn px-3 py-1 rounded-lg text-xs font-semibold bg-navy-900 text-slate-300 border border-navy-600';
+            });
+            filterSymbols();
+          });
+        });
+      }
+
+      // Chapter 9: Risk & Position Size Calculator
+      const balIn = document.getElementById('riskBalanceInput');
+      const pctIn = document.getElementById('riskPercentInput');
+      const slIn = document.getElementById('riskSlPipsInput');
+      if (balIn && pctIn && slIn) {
+        const updateRiskCalc = () => {
+          const bal = Math.max(0, parseFloat(balIn.value) || 0);
+          const pct = Math.max(0, parseFloat(pctIn.value) || 0);
+          const sl = Math.max(1, parseFloat(slIn.value) || 1);
+          const riskDollars = bal * (pct / 100);
+          const lots = riskDollars / (sl * 10);
+          document.getElementById('riskLotOutput').textContent = `${lots.toFixed(2)} lots`;
+          document.getElementById('riskDollarOutput').textContent = `Max Risk: $${riskDollars.toFixed(2)}`;
+        };
+        balIn.addEventListener('input', updateRiskCalc);
+        pctIn.addEventListener('input', updateRiskCalc);
+        slIn.addEventListener('input', updateRiskCalc);
+      }
+    }
+
+    window.checkQuizAnswer = function(chapterId, selectedIdx) {
+      const ch = CHAPTERS.find(c => c.id === chapterId);
+      if (!ch) return;
+      const isCorrect = selectedIdx === ch.quiz.answer;
+      const feedback = document.getElementById('quizFeedbackBox');
+      feedback.classList.remove('hidden');
+      feedback.className = `mt-3 p-3.5 rounded-xl text-xs sm:text-sm border ${
+        isCorrect
+          ? 'bg-emerald-500/15 border-emerald-400/50 text-emerald-200'
+          : 'bg-amber-500/15 border-amber-400/50 text-amber-200'
+      }`;
+      feedback.innerHTML = `<strong>${isCorrect ? '✓ Correct!' : 'Not quite — Review:'}</strong> ${ch.quiz.explanation}`;
+    };
+
+    // =========================================================================
+    // 8. GLOBAL HEADER QUICK SEARCH & MOBILE DRAWER CONTROLS
+    // =========================================================================
+    const searchInput = document.getElementById('globalSearchInput');
+    const searchBox = document.getElementById('searchResultsBox');
+
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) {
+        searchBox.classList.add('hidden');
+        return;
+      }
+
+      const chapterMatches = CHAPTERS.filter(ch =>
+        `${ch.title} ${ch.subtitle} ${ch.keywords}`.toLowerCase().includes(q)
+      );
+      const symbolMatches = CURRENCY_DIRECTORY.filter(s =>
+        `${s.symbol} ${s.code} ${s.name} ${s.nickname}`.toLowerCase().includes(q)
+      ).slice(0, 5);
+
+      let resultsHtml = '';
+      if (symbolMatches.length) {
+        resultsHtml += `<div class="text-[10px] uppercase font-bold text-gold-400 px-2.5 py-1">Currency &amp; Trading Symbols (Chapter 2)</div>`;
+        symbolMatches.forEach(s => {
+          resultsHtml += `
+            <button onclick="navigateTo(2); document.getElementById('searchResultsBox').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-navy-800 flex items-center justify-between text-xs">
+              <span><strong class="text-gold-400 font-display text-sm mr-2">${s.symbol}</strong> <strong class="text-white">${s.code}</strong> — ${s.name}</span>
+              <span class="text-slate-400">${s.nickname}</span>
+            </button>
+          `;
+        });
+      }
+
+      if (chapterMatches.length) {
+        resultsHtml += `<div class="text-[10px] uppercase font-bold text-gold-400 px-2.5 py-1 mt-1">Chapters</div>`;
+        chapterMatches.forEach(ch => {
+          resultsHtml += `
+            <button onclick="navigateTo(${ch.id}); document.getElementById('searchResultsBox').classList.add('hidden');" class="w-full text-left px-3 py-2 rounded-xl hover:bg-navy-800 block">
+              <div class="text-xs font-bold text-white">Chapter ${ch.id}: ${ch.title}</div>
+              <div class="text-[11px] text-slate-400 truncate">${ch.subtitle}</div>
+            </button>
+          `;
+        });
+      }
+
+      if (!resultsHtml) {
+        resultsHtml = `<div class="p-3 text-xs text-slate-400 text-center">No matching chapters or symbols for "${q}".</div>`;
+      }
+
+      searchBox.innerHTML = resultsHtml;
+      searchBox.classList.remove('hidden');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!searchInput.contains(e.target) && !searchBox.contains(e.target)) {
+        searchBox.classList.add('hidden');
+      }
+    });
+
+    const sidebar = document.getElementById('tocSidebar');
+    const backdrop = document.getElementById('drawerBackdrop');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      sidebar.classList.remove('-translate-x-full');
+      backdrop.classList.remove('hidden');
+    });
+    function closeMobileDrawer() {
+      sidebar.classList.add('-translate-x-full');
+      backdrop.classList.add('hidden');
+    }
+    document.getElementById('closeDrawerBtn').addEventListener('click', closeMobileDrawer);
+    backdrop.addEventListener('click', closeMobileDrawer);
+
+    // Initialize Application
+    updateProgressUI();
+    renderSidebar();
+    renderCurrentView();
+  </script>
+</body>
+</html>
